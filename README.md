@@ -10,8 +10,8 @@ Ye link hamesha sab se nayi release ka APK deta hai. Purane versions ke liye [Re
 
 | | |
 |---|---|
-| **Latest version** | v2 |
-| **Release date** | 20 December 2026 |
+| **Latest version** | v4 |
+| **Release date** | 23 December 2026 |
 | **File** | `deviceguard.apk` |
 
 <!-- Naya APK upload karne ke baad upar version aur date update karein. -->
@@ -29,5 +29,5 @@ Ye link hamesha sab se nayi release ka APK deta hai. Purane versions ke liye [Re
    `flutter build apk --release`
    (APK `build/app/outputs/flutter-apk/app-release.apk` par banta hai.)
 2. Us file ka naam badal kar **`deviceguard.apk`** rakhein — naam hamesha yehi rakhein, taake upar wala download link khud-ba-khud sab se naye version ki taraf ishara karta rahe.
-3. Is repo mein **Releases → Draft a new release** par jayein, naya tag rakhein (pichla tag `v2` tha, to agla masalan `v3`), aur `deviceguard.apk` ko release asset ke tor par attach karke publish karein.
+3. Is repo mein **Releases → Draft a new release** par jayein, naya tag rakhein (pichla tag `v4` tha, to agla masalan `v5`), aur `deviceguard.apk` ko release asset ke tor par attach karke publish karein.
 4. Is README mein upar **Latest version** aur **Release date** update karein (aur `index.html` mein bhi, agar GitHub Pages on hai).
